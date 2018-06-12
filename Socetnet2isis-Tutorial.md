@@ -15,7 +15,10 @@ The steps to use the Socetnet2isis script are:
 
 
 <h1>Optional Arguments</h1>
-<b>outpath</b>: Directory for the control network to be output to which has the same name as the .atf file.
+
+<ul>
+  <li><b>outpath</b>: Directory for the control network to be output to which has the same name as the .atf file.</li>
+</ul> 
 <br>
 
 <h1>Example call</h1>
