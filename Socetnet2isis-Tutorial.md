@@ -9,12 +9,13 @@ The steps to use the Socetnet2isis script are:
 <h1>Required Arguments</h1><br>
 <b>at_file</b>: The .atf file associated with your Socet project <br>
 <b>cub_file_path</b>: The path to the .cub files you are working with <br>
-<b>extension</b>: The extension of the cub files i.e something.8bit.cub, where .8bit.cub is the extension <br>
+<b>extension</b>: The extension of the cub files i.e something.8bit.cub where .8bit.cub is the extension <br>
 <b>target_name</b>: The name of the target body i.e. Mars <br>
 
 <h1>Option Arguments</h1>
 <b>outpath</b>: The name of the .net file i.e. if outpath is set to something you would get a something.net file
+<br>
 
-Example call:
+<h1>Example call</h1>
 
-socetnet2isis mars.atf /home/mars/cubs/ .mars.cub Mars 
+<b>socetnet2isis mars.atf /home/mars/cubs/ .mars.cub Mars</b>
