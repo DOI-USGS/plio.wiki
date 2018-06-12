@@ -23,4 +23,4 @@ The steps to use the Socetnet2isis script are:
 
 <h1>Example call</h1>
 
-<b>socetnet2isis mars.net 1.524 1.31 /home/path/cubs/ .mars.cub cub_list.lst /home/path/gpfs/ --adjusted</b>
+<b>socetnet2isis mars.net 1.524 1.31 /home/path/cubs/ .mars.cub cub_list.lst /home/path/gpfs/</b>
