@@ -2,9 +2,8 @@ The steps to use the Socetnet2isis script are:
 
 1. Clone the GitHub repo for plio (https://github.com/USGS-Astrogeology/plio)
 2. Run the command 'python setup.py install' while in your local directory for plio
-3. Navigate to the ~/plio/bin directory
-4. Run the command 'socetnet2isis cnet_file e_radius p_radius cub_path cub_extension cub_list out_gpf'
-5. This will produce a gpf file and N amount of ipf files where N is the number of cub files
+3. Run the command 'socetnet2isis cnet_file e_radius p_radius cub_path cub_extension cub_list out_gpf'
+4. This will produce a gpf file and N amount of ipf files where N is the number of cub files
 
 <h1>Required Arguments</h1>
 
