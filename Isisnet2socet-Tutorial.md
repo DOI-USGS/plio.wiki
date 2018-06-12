@@ -19,7 +19,7 @@ The steps to use the Socetnet2isis script are:
 <h1>Optional Arguments</h1>
 
 <ul>
-  <li><b>adjusted</b>: Flag for saving apriori values or adjusted values</li>
+  <li><b>adjusted</b>: Flag for saving apriori values or adjusted values.</li>
 </ul>
 
 <h1>Example call</h1>
