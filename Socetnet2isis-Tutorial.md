@@ -12,7 +12,7 @@ The steps to use the Socetnet2isis script are:
 <b>extension</b>: The extension of the cub files i.e something.8bit.cub where .8bit.cub is the extension <br>
 <b>target_name</b>: The name of the target body i.e. Mars <br>
 
-<h1>Option Arguments</h1>
+<h1>Optional Arguments</h1>
 <b>outpath</b>: The name of the .net file i.e. if outpath is set to something you would get a something.net file
 <br>
 
