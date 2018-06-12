@@ -4,7 +4,7 @@ The steps to use the Socetnet2isis script are:
 2. Run the command 'python setup.py install' while in your local directory for plio
 3. Navigate to the ~/plio/bin directory
 4. Run the command 'python socetnet2isis at_file cub_file_path extension target_name --outpath'
-5. This will return the 
+5. This will produce a .net file with the name after the --outpath argument
 
 <h1>Required Arguments</h1><br>
 <b>at_file</b>: The .atf file associated with your Socet project <br>
@@ -18,4 +18,4 @@ The steps to use the Socetnet2isis script are:
 
 <h1>Example call</h1>
 
-<b>socetnet2isis mars.atf /home/mars/cubs/ .mars.cub Mars</b>
+<b>socetnet2isis mars.atf /home/mars/cubs/ .mars.cub Mars --outpath mars</b>
