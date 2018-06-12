@@ -6,19 +6,21 @@ The steps to use the Socetnet2isis script are:
 4. This will produce a gpf file and N amount of ipf files where N is the number of cub files
 
 <h1>Required Arguments</h1>
-
-<b>cnet_file</b>: Path to an isis control network. <br>
-<b>e_radius</b>: The semimajor radius of a given target. <br>
-<b>p_radius</b>: The semiminor radius of a given target. <br>
-<b>cub_path</b>: Path to the cub files associated with a control network. <br>
-<b>cub_extension</b>: Extension for all cubes. <br>
-<b>cub_list</b>: Path to a list file of all cubes being used. <br>
-<b>out_gpf</b>: Path to save location of gpf file and new ipf files. <br>
+<ul>
+  <li><b>cnet_file</b>: Path to an isis control network. <br></li>
+  <li><b>e_radius</b>: The semimajor radius of a given target. <br></li>
+  <li><b>p_radius</b>: The semiminor radius of a given target. <br></li>
+  <li><b>cub_path</b>: Path to the cub files associated with a control network. <br></li>
+  <li><b>cub_extension</b>: Extension for all cubes. <br></li>
+  <li><b>cub_list</b>: Path to a list file of all cubes being used. <br></li>
+  <li><b>out_gpf</b>: Path to save location of gpf file and new ipf files. <br></li>
+</ul> 
 
 <h1>Optional Arguments</h1>
 
-<b>adjusted</b>: Flag for saving apriori values or adjusted values
-<br>
+<ul>
+  <li><b>adjusted</b>: Flag for saving apriori values or adjusted values</li>
+</ul>
 
 <h1>Example call</h1>
 
