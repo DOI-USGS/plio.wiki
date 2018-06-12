@@ -6,7 +6,7 @@ The steps to use the Socetnet2isis script are:
 4. Run the command 'python socetnet2isis at_file cub_file_path extension target_name --outpath'
 5. This will return the 
 
-<h1>Required Arguments</h2><br>
+<h1>Required Arguments</h1><br>
 at_file<br>: The .atf file associated with your Socet project
 cub_file_path<br>: The path to the .cub files you are working with
 extension<br>: The extension of the cub files i.e something.8bit.cub, where .8bit.cub is the extension
