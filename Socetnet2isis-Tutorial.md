@@ -6,10 +6,13 @@ The steps to use the Socetnet2isis script are:
 4. This will produce a .net file with the name after the --outpath argument
 
 <h1>Required Arguments</h1><br>
-<b>at_file</b>: Path to the .atf file for a project. <br>
-<b>cub_file_path</b>: Path to cube files related to ipf files. <br>
-<b>extension</b>: Extension for all cubes being used. i.e. .8bit.cub. <br>
-<b>target_name</b>: Name of the target body used in the control net. <br>
+<ul>
+  <li><b>at_file</b>: Path to the .atf file for a project. <br></li>
+  <li><b>cub_file_path</b>: Path to cube files related to ipf files. <br></li>
+  <li><b>extension</b>: Extension for all cubes being used. i.e. .8bit.cub. <br></li>
+  <li><b>target_name</b>: Name of the target body used in the control net. <br></li>
+</ul> 
+
 
 <h1>Optional Arguments</h1>
 <b>outpath</b>: Directory for the control network to be output to which has the same name as the .atf file.
