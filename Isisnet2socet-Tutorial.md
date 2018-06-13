@@ -8,7 +8,7 @@ The steps to use the Socetnet2isis script are:
 <h1>Required Arguments</h1>
 <ul>
   <li><b>cnet_file</b>: Path to an isis control network. <br></li>
-  <li><b>e_radius</b>: The semimajor radius of a given target. <br></li>
+  <li><b>e_radius</b>: The eccentricity of a given body target. <br></li>
   <li><b>p_radius</b>: The semiminor radius of a given target. <br></li>
   <li><b>cub_path</b>: Path to the cub files associated with a control network. <br></li>
   <li><b>cub_extension</b>: Extension for all cubes. <br></li>
